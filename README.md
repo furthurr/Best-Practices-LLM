@@ -269,9 +269,13 @@ La [guía técnica de prompting](docs/guia-tecnica-prompting.md) conserva el an�
 
 ---
 
-## Autoría y licencia
+## Autor
 
-- **Autor:** Pedro G. V. [@furthurr](https://github.com/furthurr)
+<a href="https://furthurr.github.io/" target="_blank" rel="noopener noreferrer">Pedro G. V. @furthurr</a>
+
 - **GitHub:** https://github.com/furthurr
 - **Email:** pedrogvas@gmail.com
-- **Licencia:** Apache-2.0
+
+## Licencia
+
+MIT
