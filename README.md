@@ -1,4 +1,4 @@
-# Guía de Buenas Prácticas de Prompting (12 de Sep 26)
+# Guía de Buenas Prácticas de Prompting (3 de diciembre de 2026)
 
 Una guía práctica para obtener respuestas más claras, útiles y consistentes de cualquier asistente de inteligencia artificial.
 
@@ -236,10 +236,10 @@ Las ideas anteriores funcionan con cualquier modelo, pero cada proveedor puede r
 
 - **Claude:** suele beneficiarse de instrucciones directas, ejemplos bien elegidos y etiquetas XML para separar documentos, instrucciones y entradas.
 - **OpenAI:** separa las instrucciones de aplicación de la petición del usuario y define criterios de éxito. En modelos de razonamiento, usa instrucciones de alto nivel y evita pedir una cadena de pensamiento visible.
-- **Gemini:** especifica contexto, tarea, restricciones y formato. En Gemini 3, conserva `temperature` en su valor recomendado y evalúa los niveles de thinking antes de cambiar la configuración.
+- **Gemini:** especifica contexto, tarea, restricciones y formato. Consulta los niveles de razonamiento compatibles con tu modelo antes de cambiar la configuración.
 - **Grok:** una fórmula útil es objetivo, contexto, formato de salida y criterio de calidad. Las herramientas de búsqueda deben habilitarse explícitamente cuando necesites información actual.
-- **Llama:** respeta la plantilla de conversación del entorno donde se ejecute. Las capacidades de texto e imagen pueden variar entre versiones y proveedores de despliegue.
-- **DeepSeek:** el modo thinking está activo por defecto en sus modelos actuales. Elige entre thinking y non-thinking según la complejidad de la tarea y mantén estable el prefijo si quieres aprovechar el caching.
+- **Meta:** usa la plantilla de conversación del modelo y del entorno de ejecución; no asumas que Llama y Muse comparten formato.
+- **DeepSeek:** elige entre los modos con y sin razonamiento según la complejidad de la tarea. Mantén estable el prefijo para aprovechar la caché.
 
 Estas diferencias son orientativas. Los modelos y sus parámetros cambian con frecuencia, por lo que los detalles técnicos deben consultarse en la [guía técnica](docs/guia-tecnica-prompting.md) y en la documentación oficial de cada proveedor.
 
@@ -265,7 +265,7 @@ La [guía técnica de prompting](docs/guia-tecnica-prompting.md) conserva el an�
 - Migraciones, compatibilidad y deprecaciones.
 - Enlaces a las fuentes oficiales verificadas.
 
-*Guía general actualizada: 2026-09-12*
+*Guía general actualizada: 2026-12-03*
 
 ---
 
